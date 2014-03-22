@@ -1,6 +1,28 @@
 ### Frequently asked questions
 
-_(soon)_
+**Q:** _SCMBot is not working correctly, some functions are not working._  
+**A:** Software is still in development process (alpha version), errors and bugs are permissible.  
+
+**Q:** _I can't login at Steam server. Server is showing CAPTCHA, but not accepting it._  
+**A:** Wait for some time, then try to login again.
+
+**Q:** _Message "You are currently unable to use the Community Market on this device"._  
+**A:** Steam has some limitation for using the Community Market. Check the limitations at [Steam support website](https://support.steampowered.com/kb_article.php?ref=1047-EDFM-2932&l=english).
+
+**Q:** _Erros in SCMBot’s log appears. For example, "Json without data"._  
+**A:** Likely, Steam Market’s servers are busy at this moment. Servers can't correctly process your request and sends back data that SCMBot can't parse.  
+
+**Q:** _SCMBot is not buying items for the wished price._  
+**A:** SCMBot is buying items only if their price is less of the wished price. 
+
+**Q:** _Where can I find SCMBot settings?_   
+**А:** SCMBot has icon in system tray (down right corner of the screen). Use mouse right click on the icon to see menu.
+
+**Q:** _What are optimal options for delay value and number of threads?_  
+**А:** More delay value and less number of thread are better. Optimal values shows automatically by default. It's not recommended to overload Steam’s servers.  
+
+**Q:** _Can I be banned at Steam’s servers for SCMBot use?_  
+**А:** Using of software to automate operations at Community Market is breaking user agreement. So the ability of blocking your Steam account is possibly. In case of blocking your Steam account, the AUTHOR is not bearing any responsibilities. You are using SCMBot at your’s own risk.  
 
 
 ***
