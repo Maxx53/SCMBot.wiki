@@ -6,7 +6,7 @@ Import cookie tool is useful if you have problems with login. Also It helps to b
 
 ![](http://scmbot.ru/img/cook_wiki/1.png)
 
-2) Open main page of [Steam Community Market](http://steamcommunity.com/market/) in your Web Browser (you need to be logged in)
+2) Open main page of [Steam Community Market](http://steamcommunity.com/market/) in your Web Browser (you need to be logged in). **Make sure that market is available in your browser**.
 
 3) Follow instructions below for your Web Browser.
 
